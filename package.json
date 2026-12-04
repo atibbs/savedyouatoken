@@ -2,7 +2,7 @@
   "name": "savedyouatoken",
   "version": "0.1.0",
   "private": true,
-  "description": "savedyouatoken.com — find the waste in your LLM prompts before your invoice does.",
+  "description": "savedyouatoken.com \u2014 find the waste in your LLM prompts before your invoice does.",
   "homepage": "https://savedyouatoken.com",
   "repository": {
     "type": "git",
@@ -43,7 +43,6 @@
   },
   "overrides": {
     "esbuild": "^0.28.1",
-    "next": "^16.4.3",
     "tsup": {
       "esbuild": "^0.28.1"
     },
