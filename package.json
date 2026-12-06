@@ -46,6 +46,9 @@
     "tsup": {
       "esbuild": "^0.28.1"
     },
-    "zod": "^4.6.6"
+    "zod": "^4.6.6",
+    "@fission-ai/openspec": {
+      "cross-spawn": "7.1.2"
+    }
   }
 }
