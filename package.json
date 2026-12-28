@@ -48,7 +48,7 @@
     },
     "zod": "^4.6.6",
     "@fission-ai/openspec": {
-      "cross-spawn": "7.1.2"
+      "cross-spawn": "8.0.0"
     }
   }
 }
