@@ -103,6 +103,11 @@ CI must still run the default build before this tranche merges.
   - `caniuse-lite` — CC-BY-4.0 (attribution). Transitive build-tool data used by Browserslist at
     build time only; not shipped in any published package or runtime bundle.
   - `postgres` — Unlicense (public domain), more permissive than MIT.
+  - `graceful-fs` (from 4.2.12) — BlueOak-1.0.0, added to the allow-list 2027-01-01. Permissive with
+    an explicit patent grant and no copyleft; the only redistribution condition is passing on the
+    license text or a link to it. Development-only here (via `license-checker` and Tailwind's build
+    tooling), so it is not in any published package. If a BlueOak dependency is ever bundled into
+    one, include its license text or link.
 - The only runtime dependency actually bundled into the published `savedyouatoken` CLI and
   `@savedyouatoken/sdk` tarballs is `gpt-tokenizer` (MIT). `@savedyouatoken/core` ships with zero
   runtime dependencies.
