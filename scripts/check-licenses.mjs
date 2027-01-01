@@ -18,6 +18,9 @@ const ALLOWED = new Set([
   'CC-BY-3.0',
   '(MIT AND CC-BY-3.0)',
   'CC0-1.0',
+  // Blue Oak Model License: permissive, no copyleft; redistribution only requires passing on the
+  // license text or a link to it. See the audit log for the review.
+  'BlueOak-1.0.0',
   // Bundled only as an unmodified, dynamically-used build/runtime dependency (sharp/libvips);
   // does not require this project's own license to change. See the audit log for the review.
   'LGPL-3.0-or-later',
